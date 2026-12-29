@@ -1,2 +1,28 @@
-# danprojects27
-Helpful tools created for sustainable AI use and automation
+# Dantevius Branigan | AI and Automation Projects
+
+I am a creative problem solver who turns AI ideas into tools people can use. I lead AI training, build low-cost AI workflows and show executives where AI can make a difference.
+
+[LinkedIn](https://www.linkedin.com/in/dab27)
+
+## Work Automations
+E-Commerce Operations Specialist II and AI Champions Committee member at Paciolan.
+
+I built three Claude automations that raised team efficiency by 30%.
+- Scheduled market research
+- Pick-your-own seat map builds
+- Pixel tracking for client requests
+
+## Personal Projects
+
+### AI Assistants and Bots
+- A personal assistant on Telegram
+- A chatbot assistant built with Gemini and Hermes
+- A job search bot that sends 10 curated listings every Monday and offers career coaching
+- A cloud server that keeps my main assistant online without relying on my own computer
+
+### Audio Visual Converter
+A Python tool that turns a PDF and an audio narration into a video for YouTube, using ffmpeg.
+
+## Family Business Websites
+- A Hopeless Wanderer, an online store for a luxury travel bag brand, with Stripe checkout
+- Bead-defy, a Shopify website for a hair beading tool brand
