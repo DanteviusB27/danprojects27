@@ -24,6 +24,6 @@ I built three Claude automations that raised team efficiency by 30%.
 ### Audio Visual Converter
 A Python tool that turns a PDF and an audio narration into a video for YouTube, using ffmpeg.
 
-## Family Business Websites
+## Website Builds
 - [A Hopeless Wanderer](https://ahopelesswander.com/), an online store for a luxury travel bag brand, with Stripe checkout
 - [Bead-defy](https://sparkling-shortbread-16238b.netlify.app/), a product landing page for a hair beading tool brand
