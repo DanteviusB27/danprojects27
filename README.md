@@ -22,7 +22,7 @@ I built three Claude automations that raised team efficiency by 30%.
 - Moved my main assistant from a cloud server to a containerized setup on my own PC
 
 ### Audio Visual Converter
-A Python tool that turns a PDF and an audio narration into a video for YouTube, using ffmpeg.
+- A Python tool that turns a PDF and an audio narration into a video for YouTube, using ffmpeg.
 
 ## Website Builds
 - [A Hopeless Wanderer](https://ahopelesswander.com/), an online store for a luxury travel bag brand, with Stripe checkout
