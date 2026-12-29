@@ -18,7 +18,8 @@ I built three Claude automations that raised team efficiency by 30%.
 - A personal assistant on Telegram
 - A chatbot assistant built with Gemini and Hermes
 - A job search bot that sends 10 curated listings every Monday and offers career coaching
-- A cloud server that keeps my main assistant online without relying on my own computer
+- A lead tracking bot for for-sale-by-owner properties
+- Moved my main assistant from a cloud server to a containerized setup on my own PC
 
 ### Audio Visual Converter
 A Python tool that turns a PDF and an audio narration into a video for YouTube, using ffmpeg.
