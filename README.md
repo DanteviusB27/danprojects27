@@ -9,7 +9,7 @@ E-Commerce Operations Specialist II and AI Champions Committee member at Paciola
 
 I built three Claude automations that raised team efficiency by 30%.
 - Scheduled market research
-- Pick-your-own seat map builds
+- [Pick-your-own seat map builds](work-automations/seat-maps)
 - Pixel tracking for client requests
 
 ## Personal Projects
