@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Command Center (demo data)</title>
+<style>
+body{margin:0;font:15px/1.5 system-ui,sans-serif;background:#f4f5f7;color:#16181d}
+header{background:#111827;color:#fff;padding:20px 32px;border-bottom:4px solid #4f46e5}
+h1{margin:0;font-size:22px}header p{margin:4px 0 0;color:#c7cbd6}
+main{padding:24px 32px;max-width:1100px;margin:auto}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tile,section{background:#fff;border:1px solid #e3e5ea;border-radius:10px}
+.tile{padding:14px 18px}.tile b{display:block;font-size:28px}
+section{margin-top:18px;padding:16px 18px}h2{margin:0 0 8px;font-size:16px}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px 6px;border-top:1px solid #eceef2}
+.tag{padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600}
+.Escalated{background:#fde8e8;color:#9b1c1c}.Carried{background:#fdf0d5;color:#8a5300}.Today{background:#e3f0ff;color:#1e4f8f}
+@media(max-width:700px){.tiles{grid-template-columns:repeat(2,1fr)}}
+</style></head><body>
+<header><h1>Daily Command Center</h1><p>Demo: every client, case and message here is made up.</p></header>
+<main><div class="tiles" id="tiles"></div>
+<section><h2>Cases</h2><table><thead><tr><th>Client</th><th>Subject</th><th>Status</th><th>Days open</th><th>Priority</th></tr></thead><tbody id="cases"></tbody></table></section>
+<section><h2>Inbox and chat needing action</h2><table><thead><tr><th>Source</th><th>Item</th><th>Days waiting</th><th>Priority</th></tr></thead><tbody id="inbox"></tbody></table></section>
+</main>
+<script>
+const cases=[["Example State","Update event logos","New",4],["Sample University","Add tracking pixel","Work in Progress",16],["Demo Arts Center","Seat map correction","Waiting for Customer",6],["Placeholder College","New season setup","Updated",1],["Example State","Donation add-on question","Work in Progress",3]];
+const inbox=[["Email","Client asked for a launch date",2],["Chat","Teammate needs a file review",1],["Calendar","Confirm Friday onboarding call",0]];
+const tier=(d,s)=>d>=14||(s==="New"&&d>=3)?"Escalated":d>=3?"Carried over":"Today";
+const msg=d=>d>=2?"Escalated":d===1?"Carried over":"Today";
+const tag=t=>`<span class="tag ${t.split(" ")[0]}">${t}</span>`;
+const rows=cases.map(c=>[...c,tier(c[3],c[2])]).sort((a,b)=>b[3]-a[3]);
+document.getElementById("cases").innerHTML=rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${tag(r[4])}</td></tr>`).join("");
+document.getElementById("inbox").innerHTML=inbox.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${tag(msg(r[2]))}</td></tr>`).join("");
+const n=t=>rows.filter(r=>r[4]===t).length;
+document.getElementById("tiles").innerHTML=[["Open cases",rows.length],["Escalated",n("Escalated")],["Carried over",n("Carried over")],["Inbox items",inbox.length]].map(([k,v])=>`<div class="tile">${k}<b>${v}</b></div>`).join("");
+</script></body></html>
